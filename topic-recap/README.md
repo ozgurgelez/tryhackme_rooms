@@ -2,4 +2,6 @@
 
 Web Security Monitoring başlığında öğrenilenleri tekrar etmek için ayrılmış oda.
 
-Görev dosyaları, oda görevleri netleştikçe eklenecek.
+Konu notları henüz hazırlanmadı.
+
+[Odalar](../README.md)

@@ -1,10 +1,10 @@
-# Task 4 — Protecting the Web
+# Güvenlik kontrollerinin etkisini ölçmek
 
-## Answer
+Bir oturum zaman aşımı ayarını değerlendirirken iki durumu ayrı ayrı kontrol ederim.
 
+- Uzun süre işlem yapmayan kullanıcının oturumu sunucuda sona eriyor mu?
+- Aktif kullanıcı, normal bir işlem sırasında beklenmedik şekilde oturumdan çıkarılıyor mu?
 
-## Notes
+İlk gözlem güvenlik hedefini, ikincisi kullanıcıya etkisini ölçer. Yalnızca giriş ekranına yönlendirilmek, sunucunun eski oturumu geçersiz kıldığını kanıtlamaz.
 
-
-## References
-
+[Konu notlarına dön](../README.md)

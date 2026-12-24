@@ -2,4 +2,6 @@
 
 Web saldırılarını ve tespit yöntemlerini log ve ağ trafiği analiziyle inceleyen oda.
 
-Görev dosyaları, oda görevleri netleştikçe eklenecek.
+Konu notları henüz hazırlanmadı.
+
+[Odalar](../README.md)

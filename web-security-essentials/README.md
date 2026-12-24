@@ -1,13 +1,15 @@
 # Web Security Essentials
 
-Web'in nasıl çalıştığı, yaygın web güvenliği riskleri ve daha güvenli internet kullanımı.
+Bir web uygulamasında neyin korunması gerektiğini, hangi kayıtların işe yaradığını ve güvenlik kontrollerinin etkisini nasıl değerlendirebileceğimi özetledim.
 
-## Görevler
+## Konu notları
 
-- [Task 1 — Introduction](tasks/task-01-introduction.md)
-- [Task 2 — Why Web?](tasks/task-02-why-web.md)
-- [Task 3 — Web Infrastructure](tasks/task-03-web-infrastructure.md)
-- [Task 4 — Protecting the Web](tasks/task-04-protecting-the-web.md)
-- [Task 5 — Defence Systems](tasks/task-05-defence-systems.md)
-- [Task 6 — Practice Scenario](tasks/task-06-practice-scenario.md)
-- [Task 7 — Conclusion](tasks/task-07-conclusion.md)
+1. [Neyi koruyoruz?](tasks/task-01-introduction.md)
+2. [Tarayıcı ve sunucu arasındaki güven sınırı](tasks/task-02-why-web.md)
+3. [Bir isteğin izini kayıtlarda sürmek](tasks/task-03-web-infrastructure.md)
+4. [Güvenlik kontrollerinin etkisini ölçmek](tasks/task-04-protecting-the-web.md)
+5. [Güvenlik uyarılarını yorumlamak](tasks/task-05-defence-systems.md)
+6. [Örnek olay — Dosya yükleme hataları](tasks/task-06-practice-scenario.md)
+7. [Tekrar — Gözlem, yorum ve kanıt](tasks/task-07-conclusion.md)
+
+[Odalar](../README.md)

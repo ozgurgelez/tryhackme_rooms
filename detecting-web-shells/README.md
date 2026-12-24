@@ -2,4 +2,6 @@
 
 Logları, dosya sistemlerini ve ağ trafiğini analiz ederek web shell tespitini inceleyen oda.
 
-Görev dosyaları, oda görevleri netleştikçe eklenecek.
+Konu notları henüz hazırlanmadı.
+
+[Odalar](../README.md)

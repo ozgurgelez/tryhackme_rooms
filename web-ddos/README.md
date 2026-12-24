@@ -2,4 +2,6 @@
 
 DDoS saldırılarını, tespit yöntemlerini ve korunma stratejilerini inceleyen oda.
 
-Görev dosyaları, oda görevleri netleştikçe eklenecek.
+Konu notları henüz hazırlanmadı.
+
+[Odalar](../README.md)

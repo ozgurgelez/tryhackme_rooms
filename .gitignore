@@ -1,0 +1,5 @@
+# Kişisel çalışma dosyaları ve yerel Git yedekleri
+/ozel/
+*.private.md
+*.bundle
+.DS_Store
